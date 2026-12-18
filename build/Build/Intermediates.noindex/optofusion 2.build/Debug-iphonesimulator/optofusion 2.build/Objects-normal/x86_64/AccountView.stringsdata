@@ -1,0 +1,448 @@
+{
+  "source": "/Users/anuj/Desktop/optofusion 2/optofusion 2/optofusion 2/Views/AccountView.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "Account",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 32
+        }
+      },
+      {
+        "comment": "",
+        "key": "OptoFusion v1.0.0 • Build 1",
+        "location": {
+          "startingColumn": 14,
+          "startingLine": 143
+        }
+      },
+      {
+        "comment": "",
+        "key": "AT",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 44
+        }
+      },
+      {
+        "comment": "",
+        "key": "Anuj Singh Thakur",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 49
+        }
+      },
+      {
+        "comment": "",
+        "key": "anuj@optofusion.com",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 52
+        }
+      },
+      {
+        "comment": "",
+        "key": "Premium Member",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 55
+        }
+      },
+      {
+        "comment": "",
+        "key": "Log Out",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 131
+        }
+      },
+      {
+        "comment": "",
+        "key": "My Orders",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 215
+        }
+      },
+      {
+        "comment": "",
+        "key": "Your placed orders will appear here.",
+        "location": {
+          "startingColumn": 39,
+          "startingLine": 198
+        }
+      },
+      {
+        "comment": "",
+        "key": "No orders yet",
+        "location": {
+          "startingColumn": 21,
+          "startingLine": 196
+        }
+      },
+      {
+        "comment": "",
+        "key": "Confirmed",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 226
+        }
+      },
+      {
+        "comment": "",
+        "key": "%@ x%lld",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 243
+        }
+      },
+      {
+        "comment": "",
+        "key": "%lld item%@ • %@",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 256
+        }
+      },
+      {
+        "comment": "",
+        "key": "Saved Addresses",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 317
+        }
+      },
+      {
+        "comment": "",
+        "key": "Add a delivery address to speed up checkout.",
+        "location": {
+          "startingColumn": 39,
+          "startingLine": 282
+        }
+      },
+      {
+        "comment": "",
+        "key": "No addresses saved",
+        "location": {
+          "startingColumn": 21,
+          "startingLine": 280
+        }
+      },
+      {
+        "comment": "",
+        "key": "Add New Address",
+        "location": {
+          "startingColumn": 38,
+          "startingLine": 296
+        }
+      },
+      {
+        "comment": "",
+        "key": "DEFAULT",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 343
+        }
+      },
+      {
+        "comment": "",
+        "key": "Set as default",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 371
+        }
+      },
+      {
+        "comment": "",
+        "key": "Prescription Details",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 431
+        }
+      },
+      {
+        "comment": "",
+        "key": "Add your prescription details for a perfect fit.",
+        "location": {
+          "startingColumn": 39,
+          "startingLine": 396
+        }
+      },
+      {
+        "comment": "",
+        "key": "No prescriptions saved",
+        "location": {
+          "startingColumn": 21,
+          "startingLine": 394
+        }
+      },
+      {
+        "comment": "",
+        "key": "Add Prescription",
+        "location": {
+          "startingColumn": 38,
+          "startingLine": 410
+        }
+      },
+      {
+        "comment": "",
+        "key": "Right Eye",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 459
+        }
+      },
+      {
+        "comment": "",
+        "key": "Left Eye",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 467
+        }
+      },
+      {
+        "comment": "",
+        "key": "Add Prescription",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 517
+        }
+      },
+      {
+        "comment": "",
+        "key": "Prescription Name",
+        "location": {
+          "startingColumn": 25,
+          "startingLine": 505
+        }
+      },
+      {
+        "comment": "",
+        "key": "Eye Power",
+        "location": {
+          "startingColumn": 25,
+          "startingLine": 508
+        }
+      },
+      {
+        "comment": "",
+        "key": "Notes",
+        "location": {
+          "startingColumn": 25,
+          "startingLine": 512
+        }
+      },
+      {
+        "comment": "",
+        "key": "e.g. Anuj – Single Vision",
+        "location": {
+          "startingColumn": 31,
+          "startingLine": 506
+        }
+      },
+      {
+        "comment": "",
+        "key": "Right Eye (SPH / CYL / AXIS)",
+        "location": {
+          "startingColumn": 31,
+          "startingLine": 509
+        }
+      },
+      {
+        "comment": "",
+        "key": "Left Eye (SPH / CYL / AXIS)",
+        "location": {
+          "startingColumn": 31,
+          "startingLine": 510
+        }
+      },
+      {
+        "comment": "",
+        "key": "Lens type, coating, etc.",
+        "location": {
+          "startingColumn": 31,
+          "startingLine": 513
+        }
+      },
+      {
+        "comment": "",
+        "key": "Cancel",
+        "location": {
+          "startingColumn": 28,
+          "startingLine": 521
+        }
+      },
+      {
+        "comment": "",
+        "key": "Save",
+        "location": {
+          "startingColumn": 28,
+          "startingLine": 524
+        }
+      },
+      {
+        "comment": "",
+        "key": "Settings",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 586
+        }
+      },
+      {
+        "comment": "",
+        "key": "Notifications",
+        "location": {
+          "startingColumn": 21,
+          "startingLine": 554
+        }
+      },
+      {
+        "comment": "",
+        "key": "Privacy & Security",
+        "location": {
+          "startingColumn": 21,
+          "startingLine": 559
+        }
+      },
+      {
+        "comment": "",
+        "key": "About",
+        "location": {
+          "startingColumn": 21,
+          "startingLine": 563
+        }
+      },
+      {
+        "comment": "",
+        "key": "Push Notifications",
+        "location": {
+          "startingColumn": 24,
+          "startingLine": 555
+        }
+      },
+      {
+        "comment": "",
+        "key": "Order Updates",
+        "location": {
+          "startingColumn": 24,
+          "startingLine": 556
+        }
+      },
+      {
+        "comment": "",
+        "key": "Offers & Promotions",
+        "location": {
+          "startingColumn": 24,
+          "startingLine": 557
+        }
+      },
+      {
+        "comment": "",
+        "key": "Face ID Lock",
+        "location": {
+          "startingColumn": 24,
+          "startingLine": 560
+        }
+      },
+      {
+        "comment": "",
+        "key": "Dark Mode",
+        "location": {
+          "startingColumn": 24,
+          "startingLine": 561
+        }
+      },
+      {
+        "comment": "",
+        "key": "Terms & Conditions",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 576
+        }
+      },
+      {
+        "comment": "",
+        "key": "Privacy Policy",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 577
+        }
+      },
+      {
+        "comment": "",
+        "key": "App Version",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 565
+        }
+      },
+      {
+        "comment": "",
+        "key": "1.0.0",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 567
+        }
+      },
+      {
+        "comment": "",
+        "key": "Build",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 571
+        }
+      },
+      {
+        "comment": "",
+        "key": "1",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 573
+        }
+      },
+      {
+        "comment": "",
+        "key": "Clear Cache",
+        "location": {
+          "startingColumn": 24,
+          "startingLine": 580
+        }
+      },
+      {
+        "comment": "",
+        "key": "Delete Account",
+        "location": {
+          "startingColumn": 24,
+          "startingLine": 582
+        }
+      },
+      {
+        "comment": "",
+        "key": "Help & Support",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 632
+        }
+      },
+      {
+        "comment": "",
+        "key": "Frequently Asked Questions",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 606
+        }
+      },
+      {
+        "comment": "",
+        "key": "Need help? We are here for you.",
+        "location": {
+          "startingColumn": 18,
+          "startingLine": 638
+        }
+      }
+    ]
+  },
+  "version": 1
+}

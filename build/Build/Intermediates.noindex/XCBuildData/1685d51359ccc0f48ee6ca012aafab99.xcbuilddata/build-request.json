@@ -1,0 +1,64 @@
+{
+  "buildCommand" : {
+    "command" : "build",
+    "skipDependencies" : false,
+    "style" : "buildOnly"
+  },
+  "configuredTargets" : [
+    {
+      "guid" : "bf77b3df5c791fabb7575d903f89fdc29a161a5cb7ddbda80619e22dc2e7cb61"
+    }
+  ],
+  "containerPath" : "/Users/anuj/Desktop/optofusion 2/optofusion 2/optofusion 2.xcodeproj",
+  "continueBuildingAfterErrors" : false,
+  "dependencyScope" : "workspace",
+  "enableIndexBuildArena" : false,
+  "hideShellScriptEnvironment" : false,
+  "parameters" : {
+    "action" : "build",
+    "activeArchitecture" : "undefined_arch",
+    "activeRunDestination" : {
+      "disableOnlyActiveArch" : true,
+      "hostTargetedPlatform" : null,
+      "platform" : "iphonesimulator",
+      "sdk" : "iphonesimulator26.5",
+      "sdkVariant" : "iphonesimulator",
+      "supportedArchitectures" : [
+        "i386",
+        "x86_64"
+      ],
+      "targetArchitecture" : "undefined_arch"
+    },
+    "arenaInfo" : {
+      "buildIntermediatesPath" : "/Users/anuj/Desktop/optofusion 2/optofusion 2/build/Build/Intermediates.noindex",
+      "buildProductsPath" : "/Users/anuj/Desktop/optofusion 2/optofusion 2/build/Build/Products",
+      "derivedDataPath" : "/Users/anuj/Desktop/optofusion 2/optofusion 2/build",
+      "indexDataStoreFolderPath" : "/Users/anuj/Desktop/optofusion 2/optofusion 2/build/Index.noindex/DataStore",
+      "indexEnableDataStore" : true,
+      "indexPCHPath" : "/Users/anuj/Desktop/optofusion 2/optofusion 2/build/Index.noindex/PrecompiledHeaders",
+      "pchPath" : "/Users/anuj/Desktop/optofusion 2/optofusion 2/build/Build/Intermediates.noindex/PrecompiledHeaders"
+    },
+    "configurationName" : "Debug",
+    "overrides" : {
+      "commandLine" : {
+        "table" : {
+          "CODE_SIGNING_ALLOWED" : "NO"
+        }
+      },
+      "synthesized" : {
+        "table" : {
+          "ACTION" : "build",
+          "ENABLE_PREVIEWS" : "NO",
+          "ENABLE_XOJIT_PREVIEWS" : "YES",
+          "ONLY_ACTIVE_ARCH" : "YES"
+        }
+      }
+    }
+  },
+  "schemeCommand" : "launch",
+  "showNonLoggedProgress" : true,
+  "useDryRun" : false,
+  "useImplicitDependencies" : true,
+  "useLegacyBuildLocations" : false,
+  "useParallelTargets" : true
+}

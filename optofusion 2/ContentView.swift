@@ -2,20 +2,22 @@
 //  ContentView.swift
 //  optofusion 2
 //
-//  Created by Anuj Singh Thakur on 17/12/26.
+//  Root view of OptoFusion – Style Your Vision.
 //
 
 import SwiftUI
 
 struct ContentView: View {
+    @State private var store = ShopViewModel()
+    @State private var searchViewModel = SearchViewModel()
+    @State private var router = TabRouter()
+
     var body: some View {
-        VStack {
-            Image(systemName: "globe")
-                .imageScale(.large)
-                .foregroundStyle(.tint)
-            Text("Hello, world!")
-        }
-        .padding()
+        MainTabView()
+            .environment(store)
+            .environment(searchViewModel)
+            .environment(router)
+            .preferredColorScheme(.light)
     }
 }
 

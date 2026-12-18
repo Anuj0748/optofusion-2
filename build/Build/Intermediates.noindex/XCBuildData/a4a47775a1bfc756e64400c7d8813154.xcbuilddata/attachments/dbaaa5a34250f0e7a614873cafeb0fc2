@@ -1,0 +1,199 @@
+{
+  "" : {
+    "diagnostics" : "/Users/anuj/Desktop/optofusion 2/optofusion 2/build/Build/Intermediates.noindex/optofusion 2.build/Debug-iphonesimulator/optofusion 2.build/Objects-normal/arm64/optofusion 2-primary.dia",
+    "emit-module-dependencies" : "/Users/anuj/Desktop/optofusion 2/optofusion 2/build/Build/Intermediates.noindex/optofusion 2.build/Debug-iphonesimulator/optofusion 2.build/Objects-normal/arm64/optofusion 2-primary-emit-module.d",
+    "emit-module-diagnostics" : "/Users/anuj/Desktop/optofusion 2/optofusion 2/build/Build/Intermediates.noindex/optofusion 2.build/Debug-iphonesimulator/optofusion 2.build/Objects-normal/arm64/optofusion 2-primary-emit-module.dia",
+    "pch" : "/Users/anuj/Desktop/optofusion 2/optofusion 2/build/Build/Intermediates.noindex/optofusion 2.build/Debug-iphonesimulator/optofusion 2.build/Objects-normal/arm64/optofusion 2-primary-Bridging-header.pch",
+    "swift-dependencies" : "/Users/anuj/Desktop/optofusion 2/optofusion 2/build/Build/Intermediates.noindex/optofusion 2.build/Debug-iphonesimulator/optofusion 2.build/Objects-normal/arm64/optofusion 2-primary.swiftdeps"
+  },
+  "/Users/anuj/Desktop/optofusion 2/optofusion 2/build/Build/Intermediates.noindex/optofusion 2.build/Debug-iphonesimulator/optofusion 2.build/DerivedSources/GeneratedAssetSymbols.swift" : {
+    "const-values" : "/Users/anuj/Desktop/optofusion 2/optofusion 2/build/Build/Intermediates.noindex/optofusion 2.build/Debug-iphonesimulator/optofusion 2.build/Objects-normal/arm64/GeneratedAssetSymbols.swiftconstvalues",
+    "dependencies" : "/Users/anuj/Desktop/optofusion 2/optofusion 2/build/Build/Intermediates.noindex/optofusion 2.build/Debug-iphonesimulator/optofusion 2.build/Objects-normal/arm64/GeneratedAssetSymbols.d",
+    "diagnostics" : "/Users/anuj/Desktop/optofusion 2/optofusion 2/build/Build/Intermediates.noindex/optofusion 2.build/Debug-iphonesimulator/optofusion 2.build/Objects-normal/arm64/GeneratedAssetSymbols.dia",
+    "index-unit-output-path" : "/optofusion 2.build/Debug-iphonesimulator/optofusion 2.build/Objects-normal/arm64/GeneratedAssetSymbols.o",
+    "llvm-bc" : "/Users/anuj/Desktop/optofusion 2/optofusion 2/build/Build/Intermediates.noindex/optofusion 2.build/Debug-iphonesimulator/optofusion 2.build/Objects-normal/arm64/GeneratedAssetSymbols.bc",
+    "object" : "/Users/anuj/Desktop/optofusion 2/optofusion 2/build/Build/Intermediates.noindex/optofusion 2.build/Debug-iphonesimulator/optofusion 2.build/Objects-normal/arm64/GeneratedAssetSymbols.o",
+    "swift-dependencies" : "/Users/anuj/Desktop/optofusion 2/optofusion 2/build/Build/Intermediates.noindex/optofusion 2.build/Debug-iphonesimulator/optofusion 2.build/Objects-normal/arm64/GeneratedAssetSymbols.swiftdeps",
+    "swiftmodule" : "/Users/anuj/Desktop/optofusion 2/optofusion 2/build/Build/Intermediates.noindex/optofusion 2.build/Debug-iphonesimulator/optofusion 2.build/Objects-normal/arm64/GeneratedAssetSymbols~partial.swiftmodule"
+  },
+  "/Users/anuj/Desktop/optofusion 2/optofusion 2/optofusion 2/Components/CommonComponents.swift" : {
+    "const-values" : "/Users/anuj/Desktop/optofusion 2/optofusion 2/build/Build/Intermediates.noindex/optofusion 2.build/Debug-iphonesimulator/optofusion 2.build/Objects-normal/arm64/CommonComponents.swiftconstvalues",
+    "dependencies" : "/Users/anuj/Desktop/optofusion 2/optofusion 2/build/Build/Intermediates.noindex/optofusion 2.build/Debug-iphonesimulator/optofusion 2.build/Objects-normal/arm64/CommonComponents.d",
+    "diagnostics" : "/Users/anuj/Desktop/optofusion 2/optofusion 2/build/Build/Intermediates.noindex/optofusion 2.build/Debug-iphonesimulator/optofusion 2.build/Objects-normal/arm64/CommonComponents.dia",
+    "index-unit-output-path" : "/optofusion 2.build/Debug-iphonesimulator/optofusion 2.build/Objects-normal/arm64/CommonComponents.o",
+    "llvm-bc" : "/Users/anuj/Desktop/optofusion 2/optofusion 2/build/Build/Intermediates.noindex/optofusion 2.build/Debug-iphonesimulator/optofusion 2.build/Objects-normal/arm64/CommonComponents.bc",
+    "object" : "/Users/anuj/Desktop/optofusion 2/optofusion 2/build/Build/Intermediates.noindex/optofusion 2.build/Debug-iphonesimulator/optofusion 2.build/Objects-normal/arm64/CommonComponents.o",
+    "swift-dependencies" : "/Users/anuj/Desktop/optofusion 2/optofusion 2/build/Build/Intermediates.noindex/optofusion 2.build/Debug-iphonesimulator/optofusion 2.build/Objects-normal/arm64/CommonComponents.swiftdeps",
+    "swiftmodule" : "/Users/anuj/Desktop/optofusion 2/optofusion 2/build/Build/Intermediates.noindex/optofusion 2.build/Debug-iphonesimulator/optofusion 2.build/Objects-normal/arm64/CommonComponents~partial.swiftmodule"
+  },
+  "/Users/anuj/Desktop/optofusion 2/optofusion 2/optofusion 2/Components/ProductComponents.swift" : {
+    "const-values" : "/Users/anuj/Desktop/optofusion 2/optofusion 2/build/Build/Intermediates.noindex/optofusion 2.build/Debug-iphonesimulator/optofusion 2.build/Objects-normal/arm64/ProductComponents.swiftconstvalues",
+    "dependencies" : "/Users/anuj/Desktop/optofusion 2/optofusion 2/build/Build/Intermediates.noindex/optofusion 2.build/Debug-iphonesimulator/optofusion 2.build/Objects-normal/arm64/ProductComponents.d",
+    "diagnostics" : "/Users/anuj/Desktop/optofusion 2/optofusion 2/build/Build/Intermediates.noindex/optofusion 2.build/Debug-iphonesimulator/optofusion 2.build/Objects-normal/arm64/ProductComponents.dia",
+    "index-unit-output-path" : "/optofusion 2.build/Debug-iphonesimulator/optofusion 2.build/Objects-normal/arm64/ProductComponents.o",
+    "llvm-bc" : "/Users/anuj/Desktop/optofusion 2/optofusion 2/build/Build/Intermediates.noindex/optofusion 2.build/Debug-iphonesimulator/optofusion 2.build/Objects-normal/arm64/ProductComponents.bc",
+    "object" : "/Users/anuj/Desktop/optofusion 2/optofusion 2/build/Build/Intermediates.noindex/optofusion 2.build/Debug-iphonesimulator/optofusion 2.build/Objects-normal/arm64/ProductComponents.o",
+    "swift-dependencies" : "/Users/anuj/Desktop/optofusion 2/optofusion 2/build/Build/Intermediates.noindex/optofusion 2.build/Debug-iphonesimulator/optofusion 2.build/Objects-normal/arm64/ProductComponents.swiftdeps",
+    "swiftmodule" : "/Users/anuj/Desktop/optofusion 2/optofusion 2/build/Build/Intermediates.noindex/optofusion 2.build/Debug-iphonesimulator/optofusion 2.build/Objects-normal/arm64/ProductComponents~partial.swiftmodule"
+  },
+  "/Users/anuj/Desktop/optofusion 2/optofusion 2/optofusion 2/Components/Theme.swift" : {
+    "const-values" : "/Users/anuj/Desktop/optofusion 2/optofusion 2/build/Build/Intermediates.noindex/optofusion 2.build/Debug-iphonesimulator/optofusion 2.build/Objects-normal/arm64/Theme.swiftconstvalues",
+    "dependencies" : "/Users/anuj/Desktop/optofusion 2/optofusion 2/build/Build/Intermediates.noindex/optofusion 2.build/Debug-iphonesimulator/optofusion 2.build/Objects-normal/arm64/Theme.d",
+    "diagnostics" : "/Users/anuj/Desktop/optofusion 2/optofusion 2/build/Build/Intermediates.noindex/optofusion 2.build/Debug-iphonesimulator/optofusion 2.build/Objects-normal/arm64/Theme.dia",
+    "index-unit-output-path" : "/optofusion 2.build/Debug-iphonesimulator/optofusion 2.build/Objects-normal/arm64/Theme.o",
+    "llvm-bc" : "/Users/anuj/Desktop/optofusion 2/optofusion 2/build/Build/Intermediates.noindex/optofusion 2.build/Debug-iphonesimulator/optofusion 2.build/Objects-normal/arm64/Theme.bc",
+    "object" : "/Users/anuj/Desktop/optofusion 2/optofusion 2/build/Build/Intermediates.noindex/optofusion 2.build/Debug-iphonesimulator/optofusion 2.build/Objects-normal/arm64/Theme.o",
+    "swift-dependencies" : "/Users/anuj/Desktop/optofusion 2/optofusion 2/build/Build/Intermediates.noindex/optofusion 2.build/Debug-iphonesimulator/optofusion 2.build/Objects-normal/arm64/Theme.swiftdeps",
+    "swiftmodule" : "/Users/anuj/Desktop/optofusion 2/optofusion 2/build/Build/Intermediates.noindex/optofusion 2.build/Debug-iphonesimulator/optofusion 2.build/Objects-normal/arm64/Theme~partial.swiftmodule"
+  },
+  "/Users/anuj/Desktop/optofusion 2/optofusion 2/optofusion 2/ContentView.swift" : {
+    "const-values" : "/Users/anuj/Desktop/optofusion 2/optofusion 2/build/Build/Intermediates.noindex/optofusion 2.build/Debug-iphonesimulator/optofusion 2.build/Objects-normal/arm64/ContentView.swiftconstvalues",
+    "dependencies" : "/Users/anuj/Desktop/optofusion 2/optofusion 2/build/Build/Intermediates.noindex/optofusion 2.build/Debug-iphonesimulator/optofusion 2.build/Objects-normal/arm64/ContentView.d",
+    "diagnostics" : "/Users/anuj/Desktop/optofusion 2/optofusion 2/build/Build/Intermediates.noindex/optofusion 2.build/Debug-iphonesimulator/optofusion 2.build/Objects-normal/arm64/ContentView.dia",
+    "index-unit-output-path" : "/optofusion 2.build/Debug-iphonesimulator/optofusion 2.build/Objects-normal/arm64/ContentView.o",
+    "llvm-bc" : "/Users/anuj/Desktop/optofusion 2/optofusion 2/build/Build/Intermediates.noindex/optofusion 2.build/Debug-iphonesimulator/optofusion 2.build/Objects-normal/arm64/ContentView.bc",
+    "object" : "/Users/anuj/Desktop/optofusion 2/optofusion 2/build/Build/Intermediates.noindex/optofusion 2.build/Debug-iphonesimulator/optofusion 2.build/Objects-normal/arm64/ContentView.o",
+    "swift-dependencies" : "/Users/anuj/Desktop/optofusion 2/optofusion 2/build/Build/Intermediates.noindex/optofusion 2.build/Debug-iphonesimulator/optofusion 2.build/Objects-normal/arm64/ContentView.swiftdeps",
+    "swiftmodule" : "/Users/anuj/Desktop/optofusion 2/optofusion 2/build/Build/Intermediates.noindex/optofusion 2.build/Debug-iphonesimulator/optofusion 2.build/Objects-normal/arm64/ContentView~partial.swiftmodule"
+  },
+  "/Users/anuj/Desktop/optofusion 2/optofusion 2/optofusion 2/Models/Models.swift" : {
+    "const-values" : "/Users/anuj/Desktop/optofusion 2/optofusion 2/build/Build/Intermediates.noindex/optofusion 2.build/Debug-iphonesimulator/optofusion 2.build/Objects-normal/arm64/Models.swiftconstvalues",
+    "dependencies" : "/Users/anuj/Desktop/optofusion 2/optofusion 2/build/Build/Intermediates.noindex/optofusion 2.build/Debug-iphonesimulator/optofusion 2.build/Objects-normal/arm64/Models.d",
+    "diagnostics" : "/Users/anuj/Desktop/optofusion 2/optofusion 2/build/Build/Intermediates.noindex/optofusion 2.build/Debug-iphonesimulator/optofusion 2.build/Objects-normal/arm64/Models.dia",
+    "index-unit-output-path" : "/optofusion 2.build/Debug-iphonesimulator/optofusion 2.build/Objects-normal/arm64/Models.o",
+    "llvm-bc" : "/Users/anuj/Desktop/optofusion 2/optofusion 2/build/Build/Intermediates.noindex/optofusion 2.build/Debug-iphonesimulator/optofusion 2.build/Objects-normal/arm64/Models.bc",
+    "object" : "/Users/anuj/Desktop/optofusion 2/optofusion 2/build/Build/Intermediates.noindex/optofusion 2.build/Debug-iphonesimulator/optofusion 2.build/Objects-normal/arm64/Models.o",
+    "swift-dependencies" : "/Users/anuj/Desktop/optofusion 2/optofusion 2/build/Build/Intermediates.noindex/optofusion 2.build/Debug-iphonesimulator/optofusion 2.build/Objects-normal/arm64/Models.swiftdeps",
+    "swiftmodule" : "/Users/anuj/Desktop/optofusion 2/optofusion 2/build/Build/Intermediates.noindex/optofusion 2.build/Debug-iphonesimulator/optofusion 2.build/Objects-normal/arm64/Models~partial.swiftmodule"
+  },
+  "/Users/anuj/Desktop/optofusion 2/optofusion 2/optofusion 2/Services/SampleData.swift" : {
+    "const-values" : "/Users/anuj/Desktop/optofusion 2/optofusion 2/build/Build/Intermediates.noindex/optofusion 2.build/Debug-iphonesimulator/optofusion 2.build/Objects-normal/arm64/SampleData.swiftconstvalues",
+    "dependencies" : "/Users/anuj/Desktop/optofusion 2/optofusion 2/build/Build/Intermediates.noindex/optofusion 2.build/Debug-iphonesimulator/optofusion 2.build/Objects-normal/arm64/SampleData.d",
+    "diagnostics" : "/Users/anuj/Desktop/optofusion 2/optofusion 2/build/Build/Intermediates.noindex/optofusion 2.build/Debug-iphonesimulator/optofusion 2.build/Objects-normal/arm64/SampleData.dia",
+    "index-unit-output-path" : "/optofusion 2.build/Debug-iphonesimulator/optofusion 2.build/Objects-normal/arm64/SampleData.o",
+    "llvm-bc" : "/Users/anuj/Desktop/optofusion 2/optofusion 2/build/Build/Intermediates.noindex/optofusion 2.build/Debug-iphonesimulator/optofusion 2.build/Objects-normal/arm64/SampleData.bc",
+    "object" : "/Users/anuj/Desktop/optofusion 2/optofusion 2/build/Build/Intermediates.noindex/optofusion 2.build/Debug-iphonesimulator/optofusion 2.build/Objects-normal/arm64/SampleData.o",
+    "swift-dependencies" : "/Users/anuj/Desktop/optofusion 2/optofusion 2/build/Build/Intermediates.noindex/optofusion 2.build/Debug-iphonesimulator/optofusion 2.build/Objects-normal/arm64/SampleData.swiftdeps",
+    "swiftmodule" : "/Users/anuj/Desktop/optofusion 2/optofusion 2/build/Build/Intermediates.noindex/optofusion 2.build/Debug-iphonesimulator/optofusion 2.build/Objects-normal/arm64/SampleData~partial.swiftmodule"
+  },
+  "/Users/anuj/Desktop/optofusion 2/optofusion 2/optofusion 2/ViewModels/SearchViewModel.swift" : {
+    "const-values" : "/Users/anuj/Desktop/optofusion 2/optofusion 2/build/Build/Intermediates.noindex/optofusion 2.build/Debug-iphonesimulator/optofusion 2.build/Objects-normal/arm64/SearchViewModel.swiftconstvalues",
+    "dependencies" : "/Users/anuj/Desktop/optofusion 2/optofusion 2/build/Build/Intermediates.noindex/optofusion 2.build/Debug-iphonesimulator/optofusion 2.build/Objects-normal/arm64/SearchViewModel.d",
+    "diagnostics" : "/Users/anuj/Desktop/optofusion 2/optofusion 2/build/Build/Intermediates.noindex/optofusion 2.build/Debug-iphonesimulator/optofusion 2.build/Objects-normal/arm64/SearchViewModel.dia",
+    "index-unit-output-path" : "/optofusion 2.build/Debug-iphonesimulator/optofusion 2.build/Objects-normal/arm64/SearchViewModel.o",
+    "llvm-bc" : "/Users/anuj/Desktop/optofusion 2/optofusion 2/build/Build/Intermediates.noindex/optofusion 2.build/Debug-iphonesimulator/optofusion 2.build/Objects-normal/arm64/SearchViewModel.bc",
+    "object" : "/Users/anuj/Desktop/optofusion 2/optofusion 2/build/Build/Intermediates.noindex/optofusion 2.build/Debug-iphonesimulator/optofusion 2.build/Objects-normal/arm64/SearchViewModel.o",
+    "swift-dependencies" : "/Users/anuj/Desktop/optofusion 2/optofusion 2/build/Build/Intermediates.noindex/optofusion 2.build/Debug-iphonesimulator/optofusion 2.build/Objects-normal/arm64/SearchViewModel.swiftdeps",
+    "swiftmodule" : "/Users/anuj/Desktop/optofusion 2/optofusion 2/build/Build/Intermediates.noindex/optofusion 2.build/Debug-iphonesimulator/optofusion 2.build/Objects-normal/arm64/SearchViewModel~partial.swiftmodule"
+  },
+  "/Users/anuj/Desktop/optofusion 2/optofusion 2/optofusion 2/ViewModels/ShopViewModel.swift" : {
+    "const-values" : "/Users/anuj/Desktop/optofusion 2/optofusion 2/build/Build/Intermediates.noindex/optofusion 2.build/Debug-iphonesimulator/optofusion 2.build/Objects-normal/arm64/ShopViewModel.swiftconstvalues",
+    "dependencies" : "/Users/anuj/Desktop/optofusion 2/optofusion 2/build/Build/Intermediates.noindex/optofusion 2.build/Debug-iphonesimulator/optofusion 2.build/Objects-normal/arm64/ShopViewModel.d",
+    "diagnostics" : "/Users/anuj/Desktop/optofusion 2/optofusion 2/build/Build/Intermediates.noindex/optofusion 2.build/Debug-iphonesimulator/optofusion 2.build/Objects-normal/arm64/ShopViewModel.dia",
+    "index-unit-output-path" : "/optofusion 2.build/Debug-iphonesimulator/optofusion 2.build/Objects-normal/arm64/ShopViewModel.o",
+    "llvm-bc" : "/Users/anuj/Desktop/optofusion 2/optofusion 2/build/Build/Intermediates.noindex/optofusion 2.build/Debug-iphonesimulator/optofusion 2.build/Objects-normal/arm64/ShopViewModel.bc",
+    "object" : "/Users/anuj/Desktop/optofusion 2/optofusion 2/build/Build/Intermediates.noindex/optofusion 2.build/Debug-iphonesimulator/optofusion 2.build/Objects-normal/arm64/ShopViewModel.o",
+    "swift-dependencies" : "/Users/anuj/Desktop/optofusion 2/optofusion 2/build/Build/Intermediates.noindex/optofusion 2.build/Debug-iphonesimulator/optofusion 2.build/Objects-normal/arm64/ShopViewModel.swiftdeps",
+    "swiftmodule" : "/Users/anuj/Desktop/optofusion 2/optofusion 2/build/Build/Intermediates.noindex/optofusion 2.build/Debug-iphonesimulator/optofusion 2.build/Objects-normal/arm64/ShopViewModel~partial.swiftmodule"
+  },
+  "/Users/anuj/Desktop/optofusion 2/optofusion 2/optofusion 2/Views/AccountView.swift" : {
+    "const-values" : "/Users/anuj/Desktop/optofusion 2/optofusion 2/build/Build/Intermediates.noindex/optofusion 2.build/Debug-iphonesimulator/optofusion 2.build/Objects-normal/arm64/AccountView.swiftconstvalues",
+    "dependencies" : "/Users/anuj/Desktop/optofusion 2/optofusion 2/build/Build/Intermediates.noindex/optofusion 2.build/Debug-iphonesimulator/optofusion 2.build/Objects-normal/arm64/AccountView.d",
+    "diagnostics" : "/Users/anuj/Desktop/optofusion 2/optofusion 2/build/Build/Intermediates.noindex/optofusion 2.build/Debug-iphonesimulator/optofusion 2.build/Objects-normal/arm64/AccountView.dia",
+    "index-unit-output-path" : "/optofusion 2.build/Debug-iphonesimulator/optofusion 2.build/Objects-normal/arm64/AccountView.o",
+    "llvm-bc" : "/Users/anuj/Desktop/optofusion 2/optofusion 2/build/Build/Intermediates.noindex/optofusion 2.build/Debug-iphonesimulator/optofusion 2.build/Objects-normal/arm64/AccountView.bc",
+    "object" : "/Users/anuj/Desktop/optofusion 2/optofusion 2/build/Build/Intermediates.noindex/optofusion 2.build/Debug-iphonesimulator/optofusion 2.build/Objects-normal/arm64/AccountView.o",
+    "swift-dependencies" : "/Users/anuj/Desktop/optofusion 2/optofusion 2/build/Build/Intermediates.noindex/optofusion 2.build/Debug-iphonesimulator/optofusion 2.build/Objects-normal/arm64/AccountView.swiftdeps",
+    "swiftmodule" : "/Users/anuj/Desktop/optofusion 2/optofusion 2/build/Build/Intermediates.noindex/optofusion 2.build/Debug-iphonesimulator/optofusion 2.build/Objects-normal/arm64/AccountView~partial.swiftmodule"
+  },
+  "/Users/anuj/Desktop/optofusion 2/optofusion 2/optofusion 2/Views/CartView.swift" : {
+    "const-values" : "/Users/anuj/Desktop/optofusion 2/optofusion 2/build/Build/Intermediates.noindex/optofusion 2.build/Debug-iphonesimulator/optofusion 2.build/Objects-normal/arm64/CartView.swiftconstvalues",
+    "dependencies" : "/Users/anuj/Desktop/optofusion 2/optofusion 2/build/Build/Intermediates.noindex/optofusion 2.build/Debug-iphonesimulator/optofusion 2.build/Objects-normal/arm64/CartView.d",
+    "diagnostics" : "/Users/anuj/Desktop/optofusion 2/optofusion 2/build/Build/Intermediates.noindex/optofusion 2.build/Debug-iphonesimulator/optofusion 2.build/Objects-normal/arm64/CartView.dia",
+    "index-unit-output-path" : "/optofusion 2.build/Debug-iphonesimulator/optofusion 2.build/Objects-normal/arm64/CartView.o",
+    "llvm-bc" : "/Users/anuj/Desktop/optofusion 2/optofusion 2/build/Build/Intermediates.noindex/optofusion 2.build/Debug-iphonesimulator/optofusion 2.build/Objects-normal/arm64/CartView.bc",
+    "object" : "/Users/anuj/Desktop/optofusion 2/optofusion 2/build/Build/Intermediates.noindex/optofusion 2.build/Debug-iphonesimulator/optofusion 2.build/Objects-normal/arm64/CartView.o",
+    "swift-dependencies" : "/Users/anuj/Desktop/optofusion 2/optofusion 2/build/Build/Intermediates.noindex/optofusion 2.build/Debug-iphonesimulator/optofusion 2.build/Objects-normal/arm64/CartView.swiftdeps",
+    "swiftmodule" : "/Users/anuj/Desktop/optofusion 2/optofusion 2/build/Build/Intermediates.noindex/optofusion 2.build/Debug-iphonesimulator/optofusion 2.build/Objects-normal/arm64/CartView~partial.swiftmodule"
+  },
+  "/Users/anuj/Desktop/optofusion 2/optofusion 2/optofusion 2/Views/CheckoutView.swift" : {
+    "const-values" : "/Users/anuj/Desktop/optofusion 2/optofusion 2/build/Build/Intermediates.noindex/optofusion 2.build/Debug-iphonesimulator/optofusion 2.build/Objects-normal/arm64/CheckoutView.swiftconstvalues",
+    "dependencies" : "/Users/anuj/Desktop/optofusion 2/optofusion 2/build/Build/Intermediates.noindex/optofusion 2.build/Debug-iphonesimulator/optofusion 2.build/Objects-normal/arm64/CheckoutView.d",
+    "diagnostics" : "/Users/anuj/Desktop/optofusion 2/optofusion 2/build/Build/Intermediates.noindex/optofusion 2.build/Debug-iphonesimulator/optofusion 2.build/Objects-normal/arm64/CheckoutView.dia",
+    "index-unit-output-path" : "/optofusion 2.build/Debug-iphonesimulator/optofusion 2.build/Objects-normal/arm64/CheckoutView.o",
+    "llvm-bc" : "/Users/anuj/Desktop/optofusion 2/optofusion 2/build/Build/Intermediates.noindex/optofusion 2.build/Debug-iphonesimulator/optofusion 2.build/Objects-normal/arm64/CheckoutView.bc",
+    "object" : "/Users/anuj/Desktop/optofusion 2/optofusion 2/build/Build/Intermediates.noindex/optofusion 2.build/Debug-iphonesimulator/optofusion 2.build/Objects-normal/arm64/CheckoutView.o",
+    "swift-dependencies" : "/Users/anuj/Desktop/optofusion 2/optofusion 2/build/Build/Intermediates.noindex/optofusion 2.build/Debug-iphonesimulator/optofusion 2.build/Objects-normal/arm64/CheckoutView.swiftdeps",
+    "swiftmodule" : "/Users/anuj/Desktop/optofusion 2/optofusion 2/build/Build/Intermediates.noindex/optofusion 2.build/Debug-iphonesimulator/optofusion 2.build/Objects-normal/arm64/CheckoutView~partial.swiftmodule"
+  },
+  "/Users/anuj/Desktop/optofusion 2/optofusion 2/optofusion 2/Views/FilterSheet.swift" : {
+    "const-values" : "/Users/anuj/Desktop/optofusion 2/optofusion 2/build/Build/Intermediates.noindex/optofusion 2.build/Debug-iphonesimulator/optofusion 2.build/Objects-normal/arm64/FilterSheet.swiftconstvalues",
+    "dependencies" : "/Users/anuj/Desktop/optofusion 2/optofusion 2/build/Build/Intermediates.noindex/optofusion 2.build/Debug-iphonesimulator/optofusion 2.build/Objects-normal/arm64/FilterSheet.d",
+    "diagnostics" : "/Users/anuj/Desktop/optofusion 2/optofusion 2/build/Build/Intermediates.noindex/optofusion 2.build/Debug-iphonesimulator/optofusion 2.build/Objects-normal/arm64/FilterSheet.dia",
+    "index-unit-output-path" : "/optofusion 2.build/Debug-iphonesimulator/optofusion 2.build/Objects-normal/arm64/FilterSheet.o",
+    "llvm-bc" : "/Users/anuj/Desktop/optofusion 2/optofusion 2/build/Build/Intermediates.noindex/optofusion 2.build/Debug-iphonesimulator/optofusion 2.build/Objects-normal/arm64/FilterSheet.bc",
+    "object" : "/Users/anuj/Desktop/optofusion 2/optofusion 2/build/Build/Intermediates.noindex/optofusion 2.build/Debug-iphonesimulator/optofusion 2.build/Objects-normal/arm64/FilterSheet.o",
+    "swift-dependencies" : "/Users/anuj/Desktop/optofusion 2/optofusion 2/build/Build/Intermediates.noindex/optofusion 2.build/Debug-iphonesimulator/optofusion 2.build/Objects-normal/arm64/FilterSheet.swiftdeps",
+    "swiftmodule" : "/Users/anuj/Desktop/optofusion 2/optofusion 2/build/Build/Intermediates.noindex/optofusion 2.build/Debug-iphonesimulator/optofusion 2.build/Objects-normal/arm64/FilterSheet~partial.swiftmodule"
+  },
+  "/Users/anuj/Desktop/optofusion 2/optofusion 2/optofusion 2/Views/HomeView.swift" : {
+    "const-values" : "/Users/anuj/Desktop/optofusion 2/optofusion 2/build/Build/Intermediates.noindex/optofusion 2.build/Debug-iphonesimulator/optofusion 2.build/Objects-normal/arm64/HomeView.swiftconstvalues",
+    "dependencies" : "/Users/anuj/Desktop/optofusion 2/optofusion 2/build/Build/Intermediates.noindex/optofusion 2.build/Debug-iphonesimulator/optofusion 2.build/Objects-normal/arm64/HomeView.d",
+    "diagnostics" : "/Users/anuj/Desktop/optofusion 2/optofusion 2/build/Build/Intermediates.noindex/optofusion 2.build/Debug-iphonesimulator/optofusion 2.build/Objects-normal/arm64/HomeView.dia",
+    "index-unit-output-path" : "/optofusion 2.build/Debug-iphonesimulator/optofusion 2.build/Objects-normal/arm64/HomeView.o",
+    "llvm-bc" : "/Users/anuj/Desktop/optofusion 2/optofusion 2/build/Build/Intermediates.noindex/optofusion 2.build/Debug-iphonesimulator/optofusion 2.build/Objects-normal/arm64/HomeView.bc",
+    "object" : "/Users/anuj/Desktop/optofusion 2/optofusion 2/build/Build/Intermediates.noindex/optofusion 2.build/Debug-iphonesimulator/optofusion 2.build/Objects-normal/arm64/HomeView.o",
+    "swift-dependencies" : "/Users/anuj/Desktop/optofusion 2/optofusion 2/build/Build/Intermediates.noindex/optofusion 2.build/Debug-iphonesimulator/optofusion 2.build/Objects-normal/arm64/HomeView.swiftdeps",
+    "swiftmodule" : "/Users/anuj/Desktop/optofusion 2/optofusion 2/build/Build/Intermediates.noindex/optofusion 2.build/Debug-iphonesimulator/optofusion 2.build/Objects-normal/arm64/HomeView~partial.swiftmodule"
+  },
+  "/Users/anuj/Desktop/optofusion 2/optofusion 2/optofusion 2/Views/MainTabView.swift" : {
+    "const-values" : "/Users/anuj/Desktop/optofusion 2/optofusion 2/build/Build/Intermediates.noindex/optofusion 2.build/Debug-iphonesimulator/optofusion 2.build/Objects-normal/arm64/MainTabView.swiftconstvalues",
+    "dependencies" : "/Users/anuj/Desktop/optofusion 2/optofusion 2/build/Build/Intermediates.noindex/optofusion 2.build/Debug-iphonesimulator/optofusion 2.build/Objects-normal/arm64/MainTabView.d",
+    "diagnostics" : "/Users/anuj/Desktop/optofusion 2/optofusion 2/build/Build/Intermediates.noindex/optofusion 2.build/Debug-iphonesimulator/optofusion 2.build/Objects-normal/arm64/MainTabView.dia",
+    "index-unit-output-path" : "/optofusion 2.build/Debug-iphonesimulator/optofusion 2.build/Objects-normal/arm64/MainTabView.o",
+    "llvm-bc" : "/Users/anuj/Desktop/optofusion 2/optofusion 2/build/Build/Intermediates.noindex/optofusion 2.build/Debug-iphonesimulator/optofusion 2.build/Objects-normal/arm64/MainTabView.bc",
+    "object" : "/Users/anuj/Desktop/optofusion 2/optofusion 2/build/Build/Intermediates.noindex/optofusion 2.build/Debug-iphonesimulator/optofusion 2.build/Objects-normal/arm64/MainTabView.o",
+    "swift-dependencies" : "/Users/anuj/Desktop/optofusion 2/optofusion 2/build/Build/Intermediates.noindex/optofusion 2.build/Debug-iphonesimulator/optofusion 2.build/Objects-normal/arm64/MainTabView.swiftdeps",
+    "swiftmodule" : "/Users/anuj/Desktop/optofusion 2/optofusion 2/build/Build/Intermediates.noindex/optofusion 2.build/Debug-iphonesimulator/optofusion 2.build/Objects-normal/arm64/MainTabView~partial.swiftmodule"
+  },
+  "/Users/anuj/Desktop/optofusion 2/optofusion 2/optofusion 2/Views/ProductDetailView.swift" : {
+    "const-values" : "/Users/anuj/Desktop/optofusion 2/optofusion 2/build/Build/Intermediates.noindex/optofusion 2.build/Debug-iphonesimulator/optofusion 2.build/Objects-normal/arm64/ProductDetailView.swiftconstvalues",
+    "dependencies" : "/Users/anuj/Desktop/optofusion 2/optofusion 2/build/Build/Intermediates.noindex/optofusion 2.build/Debug-iphonesimulator/optofusion 2.build/Objects-normal/arm64/ProductDetailView.d",
+    "diagnostics" : "/Users/anuj/Desktop/optofusion 2/optofusion 2/build/Build/Intermediates.noindex/optofusion 2.build/Debug-iphonesimulator/optofusion 2.build/Objects-normal/arm64/ProductDetailView.dia",
+    "index-unit-output-path" : "/optofusion 2.build/Debug-iphonesimulator/optofusion 2.build/Objects-normal/arm64/ProductDetailView.o",
+    "llvm-bc" : "/Users/anuj/Desktop/optofusion 2/optofusion 2/build/Build/Intermediates.noindex/optofusion 2.build/Debug-iphonesimulator/optofusion 2.build/Objects-normal/arm64/ProductDetailView.bc",
+    "object" : "/Users/anuj/Desktop/optofusion 2/optofusion 2/build/Build/Intermediates.noindex/optofusion 2.build/Debug-iphonesimulator/optofusion 2.build/Objects-normal/arm64/ProductDetailView.o",
+    "swift-dependencies" : "/Users/anuj/Desktop/optofusion 2/optofusion 2/build/Build/Intermediates.noindex/optofusion 2.build/Debug-iphonesimulator/optofusion 2.build/Objects-normal/arm64/ProductDetailView.swiftdeps",
+    "swiftmodule" : "/Users/anuj/Desktop/optofusion 2/optofusion 2/build/Build/Intermediates.noindex/optofusion 2.build/Debug-iphonesimulator/optofusion 2.build/Objects-normal/arm64/ProductDetailView~partial.swiftmodule"
+  },
+  "/Users/anuj/Desktop/optofusion 2/optofusion 2/optofusion 2/Views/SearchView.swift" : {
+    "const-values" : "/Users/anuj/Desktop/optofusion 2/optofusion 2/build/Build/Intermediates.noindex/optofusion 2.build/Debug-iphonesimulator/optofusion 2.build/Objects-normal/arm64/SearchView.swiftconstvalues",
+    "dependencies" : "/Users/anuj/Desktop/optofusion 2/optofusion 2/build/Build/Intermediates.noindex/optofusion 2.build/Debug-iphonesimulator/optofusion 2.build/Objects-normal/arm64/SearchView.d",
+    "diagnostics" : "/Users/anuj/Desktop/optofusion 2/optofusion 2/build/Build/Intermediates.noindex/optofusion 2.build/Debug-iphonesimulator/optofusion 2.build/Objects-normal/arm64/SearchView.dia",
+    "index-unit-output-path" : "/optofusion 2.build/Debug-iphonesimulator/optofusion 2.build/Objects-normal/arm64/SearchView.o",
+    "llvm-bc" : "/Users/anuj/Desktop/optofusion 2/optofusion 2/build/Build/Intermediates.noindex/optofusion 2.build/Debug-iphonesimulator/optofusion 2.build/Objects-normal/arm64/SearchView.bc",
+    "object" : "/Users/anuj/Desktop/optofusion 2/optofusion 2/build/Build/Intermediates.noindex/optofusion 2.build/Debug-iphonesimulator/optofusion 2.build/Objects-normal/arm64/SearchView.o",
+    "swift-dependencies" : "/Users/anuj/Desktop/optofusion 2/optofusion 2/build/Build/Intermediates.noindex/optofusion 2.build/Debug-iphonesimulator/optofusion 2.build/Objects-normal/arm64/SearchView.swiftdeps",
+    "swiftmodule" : "/Users/anuj/Desktop/optofusion 2/optofusion 2/build/Build/Intermediates.noindex/optofusion 2.build/Debug-iphonesimulator/optofusion 2.build/Objects-normal/arm64/SearchView~partial.swiftmodule"
+  },
+  "/Users/anuj/Desktop/optofusion 2/optofusion 2/optofusion 2/Views/WishlistView.swift" : {
+    "const-values" : "/Users/anuj/Desktop/optofusion 2/optofusion 2/build/Build/Intermediates.noindex/optofusion 2.build/Debug-iphonesimulator/optofusion 2.build/Objects-normal/arm64/WishlistView.swiftconstvalues",
+    "dependencies" : "/Users/anuj/Desktop/optofusion 2/optofusion 2/build/Build/Intermediates.noindex/optofusion 2.build/Debug-iphonesimulator/optofusion 2.build/Objects-normal/arm64/WishlistView.d",
+    "diagnostics" : "/Users/anuj/Desktop/optofusion 2/optofusion 2/build/Build/Intermediates.noindex/optofusion 2.build/Debug-iphonesimulator/optofusion 2.build/Objects-normal/arm64/WishlistView.dia",
+    "index-unit-output-path" : "/optofusion 2.build/Debug-iphonesimulator/optofusion 2.build/Objects-normal/arm64/WishlistView.o",
+    "llvm-bc" : "/Users/anuj/Desktop/optofusion 2/optofusion 2/build/Build/Intermediates.noindex/optofusion 2.build/Debug-iphonesimulator/optofusion 2.build/Objects-normal/arm64/WishlistView.bc",
+    "object" : "/Users/anuj/Desktop/optofusion 2/optofusion 2/build/Build/Intermediates.noindex/optofusion 2.build/Debug-iphonesimulator/optofusion 2.build/Objects-normal/arm64/WishlistView.o",
+    "swift-dependencies" : "/Users/anuj/Desktop/optofusion 2/optofusion 2/build/Build/Intermediates.noindex/optofusion 2.build/Debug-iphonesimulator/optofusion 2.build/Objects-normal/arm64/WishlistView.swiftdeps",
+    "swiftmodule" : "/Users/anuj/Desktop/optofusion 2/optofusion 2/build/Build/Intermediates.noindex/optofusion 2.build/Debug-iphonesimulator/optofusion 2.build/Objects-normal/arm64/WishlistView~partial.swiftmodule"
+  },
+  "/Users/anuj/Desktop/optofusion 2/optofusion 2/optofusion 2/optofusion_2App.swift" : {
+    "const-values" : "/Users/anuj/Desktop/optofusion 2/optofusion 2/build/Build/Intermediates.noindex/optofusion 2.build/Debug-iphonesimulator/optofusion 2.build/Objects-normal/arm64/optofusion_2App.swiftconstvalues",
+    "dependencies" : "/Users/anuj/Desktop/optofusion 2/optofusion 2/build/Build/Intermediates.noindex/optofusion 2.build/Debug-iphonesimulator/optofusion 2.build/Objects-normal/arm64/optofusion_2App.d",
+    "diagnostics" : "/Users/anuj/Desktop/optofusion 2/optofusion 2/build/Build/Intermediates.noindex/optofusion 2.build/Debug-iphonesimulator/optofusion 2.build/Objects-normal/arm64/optofusion_2App.dia",
+    "index-unit-output-path" : "/optofusion 2.build/Debug-iphonesimulator/optofusion 2.build/Objects-normal/arm64/optofusion_2App.o",
+    "llvm-bc" : "/Users/anuj/Desktop/optofusion 2/optofusion 2/build/Build/Intermediates.noindex/optofusion 2.build/Debug-iphonesimulator/optofusion 2.build/Objects-normal/arm64/optofusion_2App.bc",
+    "object" : "/Users/anuj/Desktop/optofusion 2/optofusion 2/build/Build/Intermediates.noindex/optofusion 2.build/Debug-iphonesimulator/optofusion 2.build/Objects-normal/arm64/optofusion_2App.o",
+    "swift-dependencies" : "/Users/anuj/Desktop/optofusion 2/optofusion 2/build/Build/Intermediates.noindex/optofusion 2.build/Debug-iphonesimulator/optofusion 2.build/Objects-normal/arm64/optofusion_2App.swiftdeps",
+    "swiftmodule" : "/Users/anuj/Desktop/optofusion 2/optofusion 2/build/Build/Intermediates.noindex/optofusion 2.build/Debug-iphonesimulator/optofusion 2.build/Objects-normal/arm64/optofusion_2App~partial.swiftmodule"
+  }
+}
